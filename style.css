@@ -1,0 +1,113 @@
+/* ---------- BASIC RESET ---------- */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f8f8f8;
+    animation: fadePage 0.8s ease-in;
+}
+
+/* ---------- PAGE FADE IN ---------- */
+@keyframes fadePage {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* ---------- HEADER ---------- */
+.header {
+    background-color: #8b0000;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.header h1 {
+    animation: slideDown 0.8s ease-out;
+}
+
+/* Header text slide animation */
+@keyframes slideDown {
+    from {
+        transform: translateY(-30px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* ---------- NAVIGATION ---------- */
+.nav {
+    background-color: #333;
+    text-align: center;
+}
+
+.nav a {
+    color: white;
+    padding: 14px 20px;
+    display: inline-block;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.nav a:hover {
+    background-color: #555;
+}
+
+/* ---------- CONTENT ---------- */
+.content {
+    padding: 20px;
+    text-align: center;
+}
+
+/* ---------- MENU LIST ---------- */
+.menu {
+    list-style: none;
+    padding: 0;
+}
+
+.menu li {
+    background: white;
+    margin: 10px auto;
+    padding: 15px;
+    max-width: 400px;
+    border-radius: 5px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Menu hover animation */
+.menu li:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* ---------- BUTTON ---------- */
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 20px;
+    background-color: #8b0000;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+/* Button hover animation */
+.btn:hover {
+    background-color: #600000;
+    transform: scale(1.1);
+}
+
+/* ---------- FOOTER ---------- */
+.footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
